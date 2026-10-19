@@ -14,6 +14,12 @@ The names below identify workspace packages; they do not imply that a package ha
 
 ## Skills
 
+### `mbx`
+
+[Mr Boxington guidance](skill-mbx/SKILL.md) for Rust build caching, prevention-first Cargo worktree initialization, managed targets, and safe diagnostics.
+
+Try it from this repository with `pi --skill ./skill-mbx`.
+
 ### `mssql`
 
 [SQL Server documentation guidance](skill-mssql/SKILL.md) backed by the separately installed `librarian` skill's cached `MicrosoftDocs/sql-docs` checkout. Includes a topic map, example searches, include-reference guidance, and version/applicability caveats. Searches focus on SQL Server rather than dedicated Azure SQL, Synapse, or Fabric content.
