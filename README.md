@@ -331,6 +331,10 @@ pi -e ./pi-set-thinking
 
 ## Skills
 
+### `develop-skill`
+
+[Collaborative skill creation](skill-develop-skill/SKILL.md): investigate original sources, agree scope through questions, write concise guidance, and commit for review before installation.
+
 ### `mbx`
 
 [Mr Boxington guidance](skill-mbx/SKILL.md) for Rust build caching, prevention-first Cargo worktree initialization, managed targets, and safe diagnostics.
